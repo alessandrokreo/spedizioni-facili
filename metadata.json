@@ -1,0 +1,5 @@
+{
+  "name": "SpedizioniFacili AI",
+  "description": "Un assistente intelligente per l'automazione delle spedizioni. Carica i file degli ordini, normalizza gli indirizzi con Gemini AI e utilizza la modalità 'Copia Rapida' per compilare le lettere di vettura sui siti dei corrieri in pochi secondi.",
+  "requestFramePermissions": []
+}
