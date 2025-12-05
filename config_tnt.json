@@ -1,0 +1,22 @@
+{
+  "courierName": "TNT",
+  "clientCodeSelector": "input[name=\"clientCode\"]",
+  "clientCodeValue": "",
+  "fullNameSelector": "input[name=\"receiverCompanyName\"]",
+  "companySelector": "input[name=\"receiverCompanyName\"]",
+  "addressLine1Selector": "input[name=\"receiverAddress1\"]",
+  "addressLine2Selector": "textarea[name='deliveryInstructions']",
+  "citySelector": "input[name=\"receiverTown\"]",
+  "provinceSelector": "input[name=\"receiverProvince\"]",
+  "postalCodeSelector": "input[name=\"receiverPostCode\"]",
+  "countrySelector": "select[name=\"receiverCountry\"]",
+  "phoneNumberSelector": "input[name=\"receiverPhoneID1\"]",
+  "emailSelector": "input[name=\"receiverEmail\"]",
+  "contentDescriptionSelector": "input[name=\"packageContent\"]",
+  "packageWeightSelector": "input[name=\"packageItemWeight\"]",
+  "packageLengthSelector": "input[name=\"packageLength\"]",
+  "packageWidthSelector": "input[name=\"packageWidth\"]",
+  "packageHeightSelector": "input[name=\"packageHeight\"]",
+  "totalQuantitySelector": "input[name=\"packageItemNumber\"]",
+  "phoneNumberPart2Selector": "input[name=\"receiverPhoneID2\"]"
+}
